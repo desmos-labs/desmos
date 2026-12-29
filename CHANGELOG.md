@@ -2,6 +2,12 @@
 All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 -->
+## Unreleased
+### Dependencies
+- Update CometBFT to `v0.37.18` and ibc-go/v7 to `v7.10.0`.
+- Connect the ICA host query router required by the updated ibc-go host.
+- Require Go `1.22.7` or later to build. Schedule a coordinated chain upgrade before deploying this change.
+
 ## Version 7.1.0
 ### Dependencies
 - ([\#1323](https://github.com/desmos-labs/desmos/pull/1323)) Bumped `cosmos-sdk` to `v0.47.10`
